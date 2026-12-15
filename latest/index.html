@@ -472,7 +472,7 @@ body.theme-light code {
                 <a class="nav-link text-white" id="pills-requests-tab" data-toggle="pill" href="#pills-requests" role="tab" aria-controls="pills-requests" aria-selected="false">Total Requests <span class="badge badge-light">6</span></a>
             </li>
             <li class="nav-item bg-danger" data-toggle="tooltip" title="Click to view the Failed Tests">
-                <a class="nav-link text-white" id="pills-failed-tab" data-toggle="pill" href="#pills-failed" role="tab" aria-controls="pills-failed" aria-selected="false">Failed Tests <span class="badge badge-light">0</span></a>
+                <a class="nav-link text-white" id="pills-failed-tab" data-toggle="pill" href="#pills-failed" role="tab" aria-controls="pills-failed" aria-selected="false">Failed Tests <span class="badge badge-light">19</span></a>
             </li>
             <li class="nav-item bg-warning" data-toggle="tooltip" title="Click to view the Skipped Tests">
                 <a class="nav-link text-white" id="pills-skipped-tab" data-toggle="pill" href="#pills-skipped" role="tab" aria-controls="pills-skipped" aria-selected="false">Skipped Tests <span class="badge badge-light">0</span></a>
@@ -482,12 +482,12 @@ body.theme-light code {
             <div class="tab-pane fade show active" id="pills-summary" role="tabcard" aria-labelledby="pills-summary-tab">
 <div class="row">
   <div class="col-md-9 col-lg-12 main">
-   <h1 class="display-2 text-center">Petstore CRUD regression #6</h1>
-   <h5 class="text-center">Monday, 07 December 2026 20:35:54</h5>
+   <h1 class="display-2 text-center">Petstore CRUD regression #7</h1>
+   <h5 class="text-center">Tuesday, 15 December 2026 03:19:15</h5>
    <div class="row">
     <div class="col-lg-3 col-md-6">
      <div class="card text-white card-success">
-      <div class="card-body bg-success">
+      <div class="card-body bg-danger">
        <div class="rotate">
         <i class="fa fa-retweet fa-5x"></i>
        </div>
@@ -509,12 +509,12 @@ body.theme-light code {
     </div>
     <div class="col-lg-3 col-md-6">
      <div class="card text-white card-info">
-      <div class="card-body bg-success">
+      <div class="card-body bg-danger">
        <div class="rotate">
         <i class="fa fa-plus-circle fa-5x"></i>
        </div>
        <h6 class="text-uppercase">Total Failed Tests</h6>
-       <h1 class="display-1">0</h1>
+       <h1 class="display-1">19</h1>
       </div>
      </div>
     </div>
@@ -562,9 +562,9 @@ body.theme-light code {
             <div class="card border-info">
                 <div class="card-body">
                 <h5 class="card-title text-uppercase text-white text-center bg-info">Timings and Data</h5>
-                <span><i class="fas fa-stopwatch"></i></span><strong> Total run duration:</strong> 394ms<br>
-                <span><i class="fas fa-database"></i></span><strong> Total data received:</strong> 822B<br>
-                <span><i class="fas fa-stopwatch"></i></span><strong> Average response time:</strong> 47ms<br>
+                <span><i class="fas fa-stopwatch"></i></span><strong> Total run duration:</strong> 162ms<br>
+                <span><i class="fas fa-database"></i></span><strong> Total data received:</strong> 660B<br>
+                <span><i class="fas fa-stopwatch"></i></span><strong> Average response time:</strong> 10ms<br>
                 </div>
             </div>
         </div>
@@ -596,10 +596,10 @@ body.theme-light code {
                         <td class="text-center">6</td>
                         <td class="text-center">0</td>
                     </tr>
-                    <tr class="">
+                    <tr class="table-danger">
                         <td>Assertions</td>
                         <td class="text-center">20</td>
-                        <td class="text-center">0</td>
+                        <td class="text-center">19</td>
                     </tr>
                     <tr class="">
                         <td>Skipped Tests</td>
@@ -620,9 +620,414 @@ body.theme-light code {
             <div class="tab-pane fade" id="pills-failed" role="tabcard" aria-labelledby="pills-failed-tab">
                 <button id="topOfFailuresScreen" class="btn btn-outline-success btn-sm backToTop" onclick="topFunction()">Go To Top</button>
 
-                <div class="alert alert-success text-uppercase text-center">
-                     <br><br><h1 class="text-center">There are no failed tests <span><i class="far fa-thumbs-up"></i></span></h1><br><br>
-                </div>
+                    <div class="btn-group float-right" role="group" aria-label="Button Group">
+                        <button id="openAllFailed" class="btn btn-outline-success btn-sm float-right" style="text-align: center; width: 185px;">Expand All Failed Tests</button>
+                    </div>
+                    <br>
+                    <br>
+
+                    <div class="alert alert-danger text-uppercase text-center">
+                        <h4>Showing 19 Failures</h4>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-602542e2-24f3-4312-82bb-09523ac4d75b" aria-expanded="false" aria-controls="collapse" id="fails-602542e2-24f3-4312-82bb-09523ac4d75b" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 1. Create pet <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-602542e2-24f3-4312-82bb-09523ac4d75b" class="collapse" aria-labelledby="fails-602542e2-24f3-4312-82bb-09523ac4d75b">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Create: status code is 200</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected response to have status code 200 but got 500</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-104a39ee-370a-4a4a-ac1b-a1976d967206" aria-expanded="false" aria-controls="collapse" id="fails-104a39ee-370a-4a4a-ac1b-a1976d967206" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 1. Create pet <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-104a39ee-370a-4a4a-ac1b-a1976d967206" class="collapse" aria-labelledby="fails-104a39ee-370a-4a4a-ac1b-a1976d967206">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Create: id matches the sent id</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal 1797304755164</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-d5e9c79b-72da-4f52-903b-fee198bc56f2" aria-expanded="false" aria-controls="collapse" id="fails-d5e9c79b-72da-4f52-903b-fee198bc56f2" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 1. Create pet <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-d5e9c79b-72da-4f52-903b-fee198bc56f2" class="collapse" aria-labelledby="fails-d5e9c79b-72da-4f52-903b-fee198bc56f2">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Create: name matches the sent name</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal &#x27;ai-regression-1797304755164&#x27;</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-a2724169-c76c-4ea4-b595-f8ba5c137d37" aria-expanded="false" aria-controls="collapse" id="fails-a2724169-c76c-4ea4-b595-f8ba5c137d37" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 1. Create pet <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-a2724169-c76c-4ea4-b595-f8ba5c137d37" class="collapse" aria-labelledby="fails-a2724169-c76c-4ea4-b595-f8ba5c137d37">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Create: status is available</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal &#x27;available&#x27;</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-821ef219-b90c-4924-9014-126bd64d77b8" aria-expanded="false" aria-controls="collapse" id="fails-821ef219-b90c-4924-9014-126bd64d77b8" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 1. Create pet <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-821ef219-b90c-4924-9014-126bd64d77b8" class="collapse" aria-labelledby="fails-821ef219-b90c-4924-9014-126bd64d77b8">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Create: photoUrls is a non-empty array</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to be an array</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-2b37e551-29b2-46cb-b672-50984d98e190" aria-expanded="false" aria-controls="collapse" id="fails-2b37e551-29b2-46cb-b672-50984d98e190" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 2. Get pet after create <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-2b37e551-29b2-46cb-b672-50984d98e190" class="collapse" aria-labelledby="fails-2b37e551-29b2-46cb-b672-50984d98e190">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Get after create: status code is 200</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected response to have status code 200 but got 500</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-c8493351-fbba-4d21-8010-9d1c5a58e189" aria-expanded="false" aria-controls="collapse" id="fails-c8493351-fbba-4d21-8010-9d1c5a58e189" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 2. Get pet after create <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-c8493351-fbba-4d21-8010-9d1c5a58e189" class="collapse" aria-labelledby="fails-c8493351-fbba-4d21-8010-9d1c5a58e189">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Get after create: same id</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal 1797304755164</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-17a7ce7c-0d26-4a1f-9085-87c2867cd523" aria-expanded="false" aria-controls="collapse" id="fails-17a7ce7c-0d26-4a1f-9085-87c2867cd523" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 2. Get pet after create <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-17a7ce7c-0d26-4a1f-9085-87c2867cd523" class="collapse" aria-labelledby="fails-17a7ce7c-0d26-4a1f-9085-87c2867cd523">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Get after create: same name</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal &#x27;ai-regression-1797304755164&#x27;</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-b822a4ad-5661-4f64-ad69-25be386295e7" aria-expanded="false" aria-controls="collapse" id="fails-b822a4ad-5661-4f64-ad69-25be386295e7" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 2. Get pet after create <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-b822a4ad-5661-4f64-ad69-25be386295e7" class="collapse" aria-labelledby="fails-b822a4ad-5661-4f64-ad69-25be386295e7">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Get after create: status is available</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal &#x27;available&#x27;</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-85d64f84-3705-47f7-8b4d-b4af5148b979" aria-expanded="false" aria-controls="collapse" id="fails-85d64f84-3705-47f7-8b4d-b4af5148b979" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 3. Update pet <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-85d64f84-3705-47f7-8b4d-b4af5148b979" class="collapse" aria-labelledby="fails-85d64f84-3705-47f7-8b4d-b4af5148b979">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Update: status code is 200</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected response to have status code 200 but got 500</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-abdf7118-9ff9-429a-b70a-79fb256eeb30" aria-expanded="false" aria-controls="collapse" id="fails-abdf7118-9ff9-429a-b70a-79fb256eeb30" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 3. Update pet <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-abdf7118-9ff9-429a-b70a-79fb256eeb30" class="collapse" aria-labelledby="fails-abdf7118-9ff9-429a-b70a-79fb256eeb30">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Update: name changed</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal &#x27;ai-regression-1797304755164-updated&#x27;</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-6197c0d7-ec73-438c-8e34-7c6bede71de8" aria-expanded="false" aria-controls="collapse" id="fails-6197c0d7-ec73-438c-8e34-7c6bede71de8" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 3. Update pet <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-6197c0d7-ec73-438c-8e34-7c6bede71de8" class="collapse" aria-labelledby="fails-6197c0d7-ec73-438c-8e34-7c6bede71de8">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Update: status changed to sold</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal &#x27;sold&#x27;</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-a43c1e4c-d64b-4376-b13c-141eec43d46d" aria-expanded="false" aria-controls="collapse" id="fails-a43c1e4c-d64b-4376-b13c-141eec43d46d" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 3. Update pet <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-a43c1e4c-d64b-4376-b13c-141eec43d46d" class="collapse" aria-labelledby="fails-a43c1e4c-d64b-4376-b13c-141eec43d46d">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Update: id unchanged</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal 1797304755164</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-86267f07-3214-451d-806a-3cb63cabeac9" aria-expanded="false" aria-controls="collapse" id="fails-86267f07-3214-451d-806a-3cb63cabeac9" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 4. Get pet after update <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-86267f07-3214-451d-806a-3cb63cabeac9" class="collapse" aria-labelledby="fails-86267f07-3214-451d-806a-3cb63cabeac9">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Get after update: status code is 200</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected response to have status code 200 but got 500</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-2c6cb2f8-6b79-4e57-b7b8-9ec29e53aa02" aria-expanded="false" aria-controls="collapse" id="fails-2c6cb2f8-6b79-4e57-b7b8-9ec29e53aa02" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 4. Get pet after update <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-2c6cb2f8-6b79-4e57-b7b8-9ec29e53aa02" class="collapse" aria-labelledby="fails-2c6cb2f8-6b79-4e57-b7b8-9ec29e53aa02">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Get after update: name is updated</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal &#x27;ai-regression-1797304755164-updated&#x27;</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-d743c8de-f066-4f89-8bd9-d35ee2d393b8" aria-expanded="false" aria-controls="collapse" id="fails-d743c8de-f066-4f89-8bd9-d35ee2d393b8" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 4. Get pet after update <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-d743c8de-f066-4f89-8bd9-d35ee2d393b8" class="collapse" aria-labelledby="fails-d743c8de-f066-4f89-8bd9-d35ee2d393b8">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Get after update: status is sold</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected undefined to deeply equal &#x27;sold&#x27;</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-37ba51c5-0905-4a1c-b041-890c3d1038ae" aria-expanded="false" aria-controls="collapse" id="fails-37ba51c5-0905-4a1c-b041-890c3d1038ae" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 5. Delete pet <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-37ba51c5-0905-4a1c-b041-890c3d1038ae" class="collapse" aria-labelledby="fails-37ba51c5-0905-4a1c-b041-890c3d1038ae">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Delete: status code is 200</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected response to have status code 200 but got 500</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-00a0ad29-c67a-480b-b628-7df21be90d0e" aria-expanded="false" aria-controls="collapse" id="fails-00a0ad29-c67a-480b-b628-7df21be90d0e" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 6. Verify deletion <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-00a0ad29-c67a-480b-b628-7df21be90d0e" class="collapse" aria-labelledby="fails-00a0ad29-c67a-480b-b628-7df21be90d0e">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Verify deletion: status code is 404</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected response to have status code 404 but got 500</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-sm-12 mb-3">
+                    <div class="card-deck">
+                        <div class="card border-danger">
+                            <div class="card-header bg-danger">
+                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-76fca041-4e02-43c2-9fbe-58b0d94d283e" aria-expanded="false" aria-controls="collapse" id="fails-76fca041-4e02-43c2-9fbe-58b0d94d283e" class="collapsed text-white z-block">
+                                    Iteration 1 - AssertionError - Petstore CRUD Regression - 6. Verify deletion <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
+                                </a>
+                            </div>
+                            <div id="fails-collapse-76fca041-4e02-43c2-9fbe-58b0d94d283e" class="collapse" aria-labelledby="fails-76fca041-4e02-43c2-9fbe-58b0d94d283e">
+                            <div class="card-body">
+                                <h5 ><strong>Failed Test:</strong> Verify deletion: body says Pet not found</h5>
+                            <hr>
+                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
+                            <div>
+                                <pre><code >expected &#x27;{&quot;code&quot;:500,&quot;message&quot;:&quot;There was an e…&#x27; to include &#x27;Pet not found&#x27;</code></pre>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
             </div>
 
             <div class="tab-pane fade" id="pills-skipped" role="tabcard" aria-labelledby="pills-skipped-tab">
@@ -637,6 +1042,7 @@ body.theme-light code {
             <button id="topOfRequestsScreen" class="btn btn-outline-success btn-sm backToTop" onclick="topFunction()">Go To Top</button>
 
             <div class="btn-group float-right" role="group" aria-label="Button Group">
+                <button id="showOnlyFailures" class="btn btn-outline-success btn-sm float-right" style="text-align: center; width:160px;">Show Failed Iterations</button>
                 <button id="openAll" class="btn btn-outline-success btn-sm float-right" style="text-align: center; width: 140px;">Expand Folders</button>
                 <button id="openAllRequests" class="btn btn-outline-success btn-sm float-right" style="text-align: center; width: 140px;">Expand Requests</button>
             </div>
@@ -651,16 +1057,16 @@ body.theme-light code {
     </div>
     <h6 class="text-uppercase text-muted" id="iterationSelected" style="padding-top: 10px;"></h6>
 	<div class="tab-content" id="execution-data">
-            <div id="folder-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e" class="card-deck iteration-0">
+            <div id="folder-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac" class="card-deck iteration-0">
             <div class="row iteration-0">
                 <div class="col-sm-12 mb-3 iteration-0">
                 <div class="card iteration-0">
-                    <div class="card-header  bg-success iteration-0">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e" aria-expanded="false" aria-controls="collapse" id="requests-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e" class="collapsed text-white z-block">
+                    <div class="card-header  bg-danger iteration-0">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac" aria-expanded="false" aria-controls="collapse" id="requests-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac" class="collapsed text-white z-block">
                     Iteration: 1 - 1. Create pet <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e" class="collapse" aria-labelledby="requests-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e">
+                    <div id="collapse-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac" class="collapse" aria-labelledby="requests-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -675,15 +1081,15 @@ body.theme-light code {
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 249ms</span><br>
-                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 198B</span><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 500 - Internal Server Error</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 42ms</span><br>
+                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 110B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
+                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>17 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -720,7 +1126,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">103fbb8a-b10f-4adb-8ecf-ae841684ff55</td>
+                                                        <td class="text-wrap">74bbec1d-1fd9-4cd8-87fb-5bffb2733c81</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -754,8 +1160,8 @@ body.theme-light code {
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Body</h5>
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-0" class="prettyPrint">{
-          &quot;id&quot;: 1796675754325,
-          &quot;name&quot;: &quot;ai-regression-1796675754325&quot;,
+          &quot;id&quot;: 1797304755164,
+          &quot;name&quot;: &quot;ai-regression-1797304755164&quot;,
           &quot;category&quot;: {
             &quot;id&quot;: 1,
             &quot;name&quot;: &quot;Dogs&quot;
@@ -792,7 +1198,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Mon, 07 Dec 2026 20:35:54 GMT</td>
+                                                    <td class="text-wrap">Tue, 15 Dec 2026 03:19:15 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Type</td>
@@ -800,7 +1206,7 @@ body.theme-light code {
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Length</td>
-                                                    <td class="text-wrap">198</td>
+                                                    <td class="text-wrap">110</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Connection</td>
@@ -841,10 +1247,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-02fb415f-2913-45fa-92be-83f2862e3faa" class="prettyPrint">{&quot;id&quot;:1796675754325,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Dogs&quot;},&quot;name&quot;:&quot;ai-regression-1796675754325&quot;,&quot;photoUrls&quot;:[&quot;https://example.org/pet.png&quot;],&quot;tags&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;ai-api-testing&quot;}],&quot;status&quot;:&quot;available&quot;}</code></pre>
+                                                <pre><code id="copyText-b2d0c282-17d5-4f7a-872c-7736f399f5d8" class="prettyPrint">{&quot;code&quot;:500,&quot;message&quot;:&quot;There was an error processing your request. It has been logged (ID: ca90fbd578de6ad3)&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-02fb415f-2913-45fa-92be-83f2862e3faa">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-b2d0c282-17d5-4f7a-872c-7736f399f5d8">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -861,8 +1267,8 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Create: status code is 200</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
@@ -873,49 +1279,69 @@ body.theme-light code {
                                                 </tr>
                                                 <tr >
                                                     <td >Create: id matches the sent id</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Create: name matches the sent name</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Create: status is available</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Create: photoUrls is a non-empty array</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                             </tbody>
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">6</td>
-                                                    <td class="text-center">0</td>
+                                                    <td class="text-center">1</td>
+                                                    <td class="text-center">5</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row d-none">
+                                    <div class="row ">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
                                             <div class="card-body">
-                                                <h5 class="card-title text-uppercase text-white text-center bg-danger">Test Failure</h5>
+                                                <h5 class="card-title text-uppercase text-white text-center bg-danger">Test Failures</h5>
                                                 <div class="table-responsive">
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Create: status code is 200</td>
+                                                                <td class="w-55"><pre><code >expected response to have status code 200 but got 500</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Create: id matches the sent id</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal 1797304755164</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Create: name matches the sent name</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal &#x27;ai-regression-1797304755164&#x27;</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Create: status is available</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal &#x27;available&#x27;</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Create: photoUrls is a non-empty array</td>
+                                                                <td class="w-55"><pre><code >expected undefined to be an array</code></pre></td>
+                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -933,16 +1359,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-d5978065-0bef-45d0-bc24-d9b0d71e7958" class="card-deck iteration-0">
+            <div id="folder-d4749a07-8859-4eb3-9130-46c40f5d6a1a" class="card-deck iteration-0">
             <div class="row iteration-0">
                 <div class="col-sm-12 mb-3 iteration-0">
                 <div class="card iteration-0">
-                    <div class="card-header  bg-success iteration-0">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-d5978065-0bef-45d0-bc24-d9b0d71e7958" aria-expanded="false" aria-controls="collapse" id="requests-d5978065-0bef-45d0-bc24-d9b0d71e7958" class="collapsed text-white z-block">
+                    <div class="card-header  bg-danger iteration-0">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-d4749a07-8859-4eb3-9130-46c40f5d6a1a" aria-expanded="false" aria-controls="collapse" id="requests-d4749a07-8859-4eb3-9130-46c40f5d6a1a" class="collapsed text-white z-block">
                     Iteration: 1 - 2. Get pet after create <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-d5978065-0bef-45d0-bc24-d9b0d71e7958" class="collapse" aria-labelledby="requests-d5978065-0bef-45d0-bc24-d9b0d71e7958">
+                    <div id="collapse-d4749a07-8859-4eb3-9130-46c40f5d6a1a" class="collapse" aria-labelledby="requests-d4749a07-8859-4eb3-9130-46c40f5d6a1a">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -951,21 +1377,21 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Request Method:</strong> <span class="badge-outline-success badge badge-success"> GET</span><br>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://petstore3.swagger.io/api/v3/pet/1796675754325" target="_blank">https://petstore3.swagger.io/api/v3/pet/1796675754325</a><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://petstore3.swagger.io/api/v3/pet/1797304755164" target="_blank">https://petstore3.swagger.io/api/v3/pet/1797304755164</a><br>
                                     </div>
                                 </div>
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 8ms</span><br>
-                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 198B</span><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 500 - Internal Server Error</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 5ms</span><br>
+                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 110B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
+                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>0 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -998,7 +1424,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">c1d8c14e-c340-4658-9118-a83d613e128d</td>
+                                                        <td class="text-wrap">85a6d0ed-472e-42f2-a023-91a5851897db</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -1032,7 +1458,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Mon, 07 Dec 2026 20:35:54 GMT</td>
+                                                    <td class="text-wrap">Tue, 15 Dec 2026 03:19:15 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Type</td>
@@ -1040,7 +1466,7 @@ body.theme-light code {
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Length</td>
-                                                    <td class="text-wrap">198</td>
+                                                    <td class="text-wrap">110</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Connection</td>
@@ -1081,10 +1507,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-e278a452-0947-43a8-9c98-72133e85f070" class="prettyPrint">{&quot;id&quot;:1796675754325,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Dogs&quot;},&quot;name&quot;:&quot;ai-regression-1796675754325&quot;,&quot;photoUrls&quot;:[&quot;https://example.org/pet.png&quot;],&quot;tags&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;ai-api-testing&quot;}],&quot;status&quot;:&quot;available&quot;}</code></pre>
+                                                <pre><code id="copyText-2283492e-9b19-49f0-9dcf-84f4c1e936a8" class="prettyPrint">{&quot;code&quot;:500,&quot;message&quot;:&quot;There was an error processing your request. It has been logged (ID: b4cec5c661e47bb1)&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-e278a452-0947-43a8-9c98-72133e85f070">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-2283492e-9b19-49f0-9dcf-84f4c1e936a8">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -1101,49 +1527,65 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Get after create: status code is 200</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Get after create: same id</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Get after create: same name</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Get after create: status is available</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                             </tbody>
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">4</td>
                                                     <td class="text-center">0</td>
+                                                    <td class="text-center">4</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row d-none">
+                                    <div class="row ">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
                                             <div class="card-body">
-                                                <h5 class="card-title text-uppercase text-white text-center bg-danger">Test Failure</h5>
+                                                <h5 class="card-title text-uppercase text-white text-center bg-danger">Test Failures</h5>
                                                 <div class="table-responsive">
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Get after create: status code is 200</td>
+                                                                <td class="w-55"><pre><code >expected response to have status code 200 but got 500</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Get after create: same id</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal 1797304755164</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Get after create: same name</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal &#x27;ai-regression-1797304755164&#x27;</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Get after create: status is available</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal &#x27;available&#x27;</code></pre></td>
+                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -1161,16 +1603,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-f384df3b-0405-40ef-9c5c-0bfadb084c62" class="card-deck iteration-0">
+            <div id="folder-2d66f8fd-d006-466d-8d69-f1dd62dd493c" class="card-deck iteration-0">
             <div class="row iteration-0">
                 <div class="col-sm-12 mb-3 iteration-0">
                 <div class="card iteration-0">
-                    <div class="card-header  bg-success iteration-0">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-f384df3b-0405-40ef-9c5c-0bfadb084c62" aria-expanded="false" aria-controls="collapse" id="requests-f384df3b-0405-40ef-9c5c-0bfadb084c62" class="collapsed text-white z-block">
+                    <div class="card-header  bg-danger iteration-0">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-2d66f8fd-d006-466d-8d69-f1dd62dd493c" aria-expanded="false" aria-controls="collapse" id="requests-2d66f8fd-d006-466d-8d69-f1dd62dd493c" class="collapsed text-white z-block">
                     Iteration: 1 - 3. Update pet <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-f384df3b-0405-40ef-9c5c-0bfadb084c62" class="collapse" aria-labelledby="requests-f384df3b-0405-40ef-9c5c-0bfadb084c62">
+                    <div id="collapse-2d66f8fd-d006-466d-8d69-f1dd62dd493c" class="collapse" aria-labelledby="requests-2d66f8fd-d006-466d-8d69-f1dd62dd493c">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -1185,15 +1627,15 @@ body.theme-light code {
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 7ms</span><br>
-                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 201B</span><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 500 - Internal Server Error</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 4ms</span><br>
+                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 110B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
+                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>0 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -1230,7 +1672,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">34d25b3c-683f-4d9f-a911-8999b97a7abd</td>
+                                                        <td class="text-wrap">aba4945a-55fa-464e-a25b-3b7518bba3cc</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -1264,8 +1706,8 @@ body.theme-light code {
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Body</h5>
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-2" class="prettyPrint">{
-          &quot;id&quot;: 1796675754325,
-          &quot;name&quot;: &quot;ai-regression-1796675754325-updated&quot;,
+          &quot;id&quot;: 1797304755164,
+          &quot;name&quot;: &quot;ai-regression-1797304755164-updated&quot;,
           &quot;category&quot;: {
             &quot;id&quot;: 1,
             &quot;name&quot;: &quot;Dogs&quot;
@@ -1302,7 +1744,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Mon, 07 Dec 2026 20:35:54 GMT</td>
+                                                    <td class="text-wrap">Tue, 15 Dec 2026 03:19:15 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Type</td>
@@ -1310,7 +1752,7 @@ body.theme-light code {
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Length</td>
-                                                    <td class="text-wrap">201</td>
+                                                    <td class="text-wrap">110</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Connection</td>
@@ -1351,10 +1793,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-ea2983f4-2fa6-4407-879d-deba72594e3d" class="prettyPrint">{&quot;id&quot;:1796675754325,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Dogs&quot;},&quot;name&quot;:&quot;ai-regression-1796675754325-updated&quot;,&quot;photoUrls&quot;:[&quot;https://example.org/pet.png&quot;],&quot;tags&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;ai-api-testing&quot;}],&quot;status&quot;:&quot;sold&quot;}</code></pre>
+                                                <pre><code id="copyText-8133d500-72af-4d8e-8f95-b9fc6b6c6b16" class="prettyPrint">{&quot;code&quot;:500,&quot;message&quot;:&quot;There was an error processing your request. It has been logged (ID: aedbb56a16d41035)&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-ea2983f4-2fa6-4407-879d-deba72594e3d">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-8133d500-72af-4d8e-8f95-b9fc6b6c6b16">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -1371,49 +1813,65 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Update: status code is 200</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Update: name changed</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Update: status changed to sold</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Update: id unchanged</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                             </tbody>
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">4</td>
                                                     <td class="text-center">0</td>
+                                                    <td class="text-center">4</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row d-none">
+                                    <div class="row ">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
                                             <div class="card-body">
-                                                <h5 class="card-title text-uppercase text-white text-center bg-danger">Test Failure</h5>
+                                                <h5 class="card-title text-uppercase text-white text-center bg-danger">Test Failures</h5>
                                                 <div class="table-responsive">
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Update: status code is 200</td>
+                                                                <td class="w-55"><pre><code >expected response to have status code 200 but got 500</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Update: name changed</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal &#x27;ai-regression-1797304755164-updated&#x27;</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Update: status changed to sold</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal &#x27;sold&#x27;</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Update: id unchanged</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal 1797304755164</code></pre></td>
+                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -1431,16 +1889,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6" class="card-deck iteration-0">
+            <div id="folder-3025934b-31c9-4163-94b2-0d6d20b777e4" class="card-deck iteration-0">
             <div class="row iteration-0">
                 <div class="col-sm-12 mb-3 iteration-0">
                 <div class="card iteration-0">
-                    <div class="card-header  bg-success iteration-0">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6" aria-expanded="false" aria-controls="collapse" id="requests-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6" class="collapsed text-white z-block">
+                    <div class="card-header  bg-danger iteration-0">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-3025934b-31c9-4163-94b2-0d6d20b777e4" aria-expanded="false" aria-controls="collapse" id="requests-3025934b-31c9-4163-94b2-0d6d20b777e4" class="collapsed text-white z-block">
                     Iteration: 1 - 4. Get pet after update <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6" class="collapse" aria-labelledby="requests-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6">
+                    <div id="collapse-3025934b-31c9-4163-94b2-0d6d20b777e4" class="collapse" aria-labelledby="requests-3025934b-31c9-4163-94b2-0d6d20b777e4">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -1449,21 +1907,21 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Request Method:</strong> <span class="badge-outline-success badge badge-success"> GET</span><br>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://petstore3.swagger.io/api/v3/pet/1796675754325" target="_blank">https://petstore3.swagger.io/api/v3/pet/1796675754325</a><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://petstore3.swagger.io/api/v3/pet/1797304755164" target="_blank">https://petstore3.swagger.io/api/v3/pet/1797304755164</a><br>
                                     </div>
                                 </div>
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 6ms</span><br>
-                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 201B</span><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 500 - Internal Server Error</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 4ms</span><br>
+                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 110B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
+                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>0 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -1496,7 +1954,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">2c650553-14fa-4865-956d-da4bbaa858d7</td>
+                                                        <td class="text-wrap">13db4c8e-fcbf-4dbc-a6d9-c00bd96acf5d</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -1530,7 +1988,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Mon, 07 Dec 2026 20:35:54 GMT</td>
+                                                    <td class="text-wrap">Tue, 15 Dec 2026 03:19:15 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Type</td>
@@ -1538,7 +1996,7 @@ body.theme-light code {
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Length</td>
-                                                    <td class="text-wrap">201</td>
+                                                    <td class="text-wrap">110</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Connection</td>
@@ -1579,10 +2037,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-3ce0e438-b212-448f-a9b7-51fabb83a86d" class="prettyPrint">{&quot;id&quot;:1796675754325,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Dogs&quot;},&quot;name&quot;:&quot;ai-regression-1796675754325-updated&quot;,&quot;photoUrls&quot;:[&quot;https://example.org/pet.png&quot;],&quot;tags&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;ai-api-testing&quot;}],&quot;status&quot;:&quot;sold&quot;}</code></pre>
+                                                <pre><code id="copyText-2a243615-9bb4-4428-954d-1e5f3656c116" class="prettyPrint">{&quot;code&quot;:500,&quot;message&quot;:&quot;There was an error processing your request. It has been logged (ID: ebc2593fa672e910)&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-3ce0e438-b212-448f-a9b7-51fabb83a86d">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-2a243615-9bb4-4428-954d-1e5f3656c116">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -1599,43 +2057,55 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Get after update: status code is 200</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Get after update: name is updated</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Get after update: status is sold</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                             </tbody>
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">3</td>
                                                     <td class="text-center">0</td>
+                                                    <td class="text-center">3</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row d-none">
+                                    <div class="row ">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
                                             <div class="card-body">
-                                                <h5 class="card-title text-uppercase text-white text-center bg-danger">Test Failure</h5>
+                                                <h5 class="card-title text-uppercase text-white text-center bg-danger">Test Failures</h5>
                                                 <div class="table-responsive">
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Get after update: status code is 200</td>
+                                                                <td class="w-55"><pre><code >expected response to have status code 200 but got 500</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Get after update: name is updated</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal &#x27;ai-regression-1797304755164-updated&#x27;</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Get after update: status is sold</td>
+                                                                <td class="w-55"><pre><code >expected undefined to deeply equal &#x27;sold&#x27;</code></pre></td>
+                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -1653,16 +2123,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-decf315a-4db7-48a3-aafd-24b9f415fce7" class="card-deck iteration-0">
+            <div id="folder-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad" class="card-deck iteration-0">
             <div class="row iteration-0">
                 <div class="col-sm-12 mb-3 iteration-0">
                 <div class="card iteration-0">
-                    <div class="card-header  bg-success iteration-0">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-decf315a-4db7-48a3-aafd-24b9f415fce7" aria-expanded="false" aria-controls="collapse" id="requests-decf315a-4db7-48a3-aafd-24b9f415fce7" class="collapsed text-white z-block">
+                    <div class="card-header  bg-danger iteration-0">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad" aria-expanded="false" aria-controls="collapse" id="requests-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad" class="collapsed text-white z-block">
                     Iteration: 1 - 5. Delete pet <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-decf315a-4db7-48a3-aafd-24b9f415fce7" class="collapse" aria-labelledby="requests-decf315a-4db7-48a3-aafd-24b9f415fce7">
+                    <div id="collapse-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad" class="collapse" aria-labelledby="requests-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -1671,21 +2141,21 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Request Method:</strong> <span class="badge-outline-success badge badge-success"> DELETE</span><br>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://petstore3.swagger.io/api/v3/pet/1796675754325" target="_blank">https://petstore3.swagger.io/api/v3/pet/1796675754325</a><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://petstore3.swagger.io/api/v3/pet/1797304755164" target="_blank">https://petstore3.swagger.io/api/v3/pet/1797304755164</a><br>
                                     </div>
                                 </div>
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 7ms</span><br>
-                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 11B</span><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 500 - Internal Server Error</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 3ms</span><br>
+                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 110B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
+                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>0 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -1718,7 +2188,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">e557a175-b43f-4664-ac5f-d38c1f736594</td>
+                                                        <td class="text-wrap">f4045ebe-92a2-4d00-b61a-5630a7eabe7e</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -1752,7 +2222,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Mon, 07 Dec 2026 20:35:54 GMT</td>
+                                                    <td class="text-wrap">Tue, 15 Dec 2026 03:19:15 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Type</td>
@@ -1760,7 +2230,7 @@ body.theme-light code {
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Length</td>
-                                                    <td class="text-wrap">11</td>
+                                                    <td class="text-wrap">110</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Connection</td>
@@ -1801,10 +2271,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-1dc55cc5-d53b-4dd5-9a9d-8b2ee5be8797" class="prettyPrint">Pet deleted</code></pre>
+                                                <pre><code id="copyText-ae745489-b0ce-47d5-b02a-31fc7f18eaa4" class="prettyPrint">{&quot;code&quot;:500,&quot;message&quot;:&quot;There was an error processing your request. It has been logged (ID: 31b335db42ab09c4)&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-1dc55cc5-d53b-4dd5-9a9d-8b2ee5be8797">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-ae745489-b0ce-47d5-b02a-31fc7f18eaa4">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -1821,22 +2291,22 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Delete: status code is 200</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                             </tbody>
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">1</td>
                                                     <td class="text-center">0</td>
+                                                    <td class="text-center">1</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row d-none">
+                                    <div class="row ">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
@@ -1846,6 +2316,10 @@ body.theme-light code {
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Delete: status code is 200</td>
+                                                                <td class="w-55"><pre><code >expected response to have status code 200 but got 500</code></pre></td>
+                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -1863,16 +2337,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-bb34b1f4-d5f8-4193-9db6-93d57c258be5" class="card-deck iteration-0">
+            <div id="folder-2f6a209e-65d4-4876-9f82-d6dc30915d87" class="card-deck iteration-0">
             <div class="row iteration-0">
                 <div class="col-sm-12 mb-3 iteration-0">
                 <div class="card iteration-0">
-                    <div class="card-header  bg-success iteration-0">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-bb34b1f4-d5f8-4193-9db6-93d57c258be5" aria-expanded="false" aria-controls="collapse" id="requests-bb34b1f4-d5f8-4193-9db6-93d57c258be5" class="collapsed text-white z-block">
+                    <div class="card-header  bg-danger iteration-0">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-2f6a209e-65d4-4876-9f82-d6dc30915d87" aria-expanded="false" aria-controls="collapse" id="requests-2f6a209e-65d4-4876-9f82-d6dc30915d87" class="collapsed text-white z-block">
                     Iteration: 1 - 6. Verify deletion <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-bb34b1f4-d5f8-4193-9db6-93d57c258be5" class="collapse" aria-labelledby="requests-bb34b1f4-d5f8-4193-9db6-93d57c258be5">
+                    <div id="collapse-2f6a209e-65d4-4876-9f82-d6dc30915d87" class="collapse" aria-labelledby="requests-2f6a209e-65d4-4876-9f82-d6dc30915d87">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -1881,21 +2355,21 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Request Method:</strong> <span class="badge-outline-success badge badge-success"> GET</span><br>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://petstore3.swagger.io/api/v3/pet/1796675754325" target="_blank">https://petstore3.swagger.io/api/v3/pet/1796675754325</a><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://petstore3.swagger.io/api/v3/pet/1797304755164" target="_blank">https://petstore3.swagger.io/api/v3/pet/1797304755164</a><br>
                                     </div>
                                 </div>
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 404 - Not Found</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 6ms</span><br>
-                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 13B</span><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 500 - Internal Server Error</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 4ms</span><br>
+                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 110B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
+                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>0 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -1928,7 +2402,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">c056bb29-6e48-40b1-882e-685f0ef8c845</td>
+                                                        <td class="text-wrap">03177050-1f98-44d9-85d3-d51da14367a0</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -1962,7 +2436,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Mon, 07 Dec 2026 20:35:54 GMT</td>
+                                                    <td class="text-wrap">Tue, 15 Dec 2026 03:19:15 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Type</td>
@@ -1970,7 +2444,7 @@ body.theme-light code {
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Length</td>
-                                                    <td class="text-wrap">13</td>
+                                                    <td class="text-wrap">110</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Connection</td>
@@ -2011,10 +2485,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-3d6559f2-16d1-49fb-99b0-1c29ac5fe260" class="prettyPrint">Pet not found</code></pre>
+                                                <pre><code id="copyText-f80e691e-91a1-4e68-89f6-75d394ccd274" class="prettyPrint">{&quot;code&quot;:500,&quot;message&quot;:&quot;There was an error processing your request. It has been logged (ID: 5046b785c01f08c8)&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-3d6559f2-16d1-49fb-99b0-1c29ac5fe260">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-f80e691e-91a1-4e68-89f6-75d394ccd274">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -2031,37 +2505,45 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Verify deletion: status code is 404</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
                                                     <td >Verify deletion: body says Pet not found</td>
-                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
+                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                             </tbody>
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">2</td>
                                                     <td class="text-center">0</td>
+                                                    <td class="text-center">2</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row d-none">
+                                    <div class="row ">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
                                             <div class="card-body">
-                                                <h5 class="card-title text-uppercase text-white text-center bg-danger">Test Failure</h5>
+                                                <h5 class="card-title text-uppercase text-white text-center bg-danger">Test Failures</h5>
                                                 <div class="table-responsive">
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Verify deletion: status code is 404</td>
+                                                                <td class="w-55"><pre><code >expected response to have status code 404 but got 500</code></pre></td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td class="w-45 text-nowrap ">Verify deletion: body says Pet not found</td>
+                                                                <td class="w-55"><pre><code >expected &#x27;{&quot;code&quot;:500,&quot;message&quot;:&quot;There was an e…&#x27; to include &#x27;Pet not found&#x27;</code></pre></td>
+                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -2145,13 +2627,13 @@ $('#openAll').on('click', function(e) {
 let clickCount = $(this).data("clickCount") || 1
 switch (clickCount){
     case 1:
-            $('#folder-a01696d9-1885-4e39-bc14-0a508a72ec25-iteration-0').removeClass('collapsed')
-            $('#folder-collapse-a01696d9-1885-4e39-bc14-0a508a72ec25-iteration-0').addClass('show')
+            $('#folder-69d766c0-1179-4c2a-a60d-eafec74472ef-iteration-0').removeClass('collapsed')
+            $('#folder-collapse-69d766c0-1179-4c2a-a60d-eafec74472ef-iteration-0').addClass('show')
         $('#openAll').html("Collapse Folders");
         break;
     case 2:
-            $('#folder-a01696d9-1885-4e39-bc14-0a508a72ec25-iteration-0').addClass('collapsed')
-            $('#folder-collapse-a01696d9-1885-4e39-bc14-0a508a72ec25-iteration-0').removeClass('show')
+            $('#folder-69d766c0-1179-4c2a-a60d-eafec74472ef-iteration-0').addClass('collapsed')
+            $('#folder-collapse-69d766c0-1179-4c2a-a60d-eafec74472ef-iteration-0').removeClass('show')
         $('#openAll').html("Expand Folders");
         break;
 }
@@ -2167,57 +2649,57 @@ $('#openAllRequests').on('click', function(e) {
 let clickCount = $(this).data("clickCount") || 1
 switch (clickCount){
     case 1:
-            $('#requests-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').removeClass('collapsed')
-            $('#collapse-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').removeClass('collapsed')
-            $('#requests-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').addClass('show')
-            $('#collapse-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').addClass('show')
-            $('#requests-d5978065-0bef-45d0-bc24-d9b0d71e7958').removeClass('collapsed')
-            $('#collapse-d5978065-0bef-45d0-bc24-d9b0d71e7958').removeClass('collapsed')
-            $('#requests-d5978065-0bef-45d0-bc24-d9b0d71e7958').addClass('show')
-            $('#collapse-d5978065-0bef-45d0-bc24-d9b0d71e7958').addClass('show')
-            $('#requests-f384df3b-0405-40ef-9c5c-0bfadb084c62').removeClass('collapsed')
-            $('#collapse-f384df3b-0405-40ef-9c5c-0bfadb084c62').removeClass('collapsed')
-            $('#requests-f384df3b-0405-40ef-9c5c-0bfadb084c62').addClass('show')
-            $('#collapse-f384df3b-0405-40ef-9c5c-0bfadb084c62').addClass('show')
-            $('#requests-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').removeClass('collapsed')
-            $('#collapse-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').removeClass('collapsed')
-            $('#requests-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').addClass('show')
-            $('#collapse-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').addClass('show')
-            $('#requests-decf315a-4db7-48a3-aafd-24b9f415fce7').removeClass('collapsed')
-            $('#collapse-decf315a-4db7-48a3-aafd-24b9f415fce7').removeClass('collapsed')
-            $('#requests-decf315a-4db7-48a3-aafd-24b9f415fce7').addClass('show')
-            $('#collapse-decf315a-4db7-48a3-aafd-24b9f415fce7').addClass('show')
-            $('#requests-bb34b1f4-d5f8-4193-9db6-93d57c258be5').removeClass('collapsed')
-            $('#collapse-bb34b1f4-d5f8-4193-9db6-93d57c258be5').removeClass('collapsed')
-            $('#requests-bb34b1f4-d5f8-4193-9db6-93d57c258be5').addClass('show')
-            $('#collapse-bb34b1f4-d5f8-4193-9db6-93d57c258be5').addClass('show')
+            $('#requests-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').removeClass('collapsed')
+            $('#collapse-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').removeClass('collapsed')
+            $('#requests-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').addClass('show')
+            $('#collapse-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').addClass('show')
+            $('#requests-d4749a07-8859-4eb3-9130-46c40f5d6a1a').removeClass('collapsed')
+            $('#collapse-d4749a07-8859-4eb3-9130-46c40f5d6a1a').removeClass('collapsed')
+            $('#requests-d4749a07-8859-4eb3-9130-46c40f5d6a1a').addClass('show')
+            $('#collapse-d4749a07-8859-4eb3-9130-46c40f5d6a1a').addClass('show')
+            $('#requests-2d66f8fd-d006-466d-8d69-f1dd62dd493c').removeClass('collapsed')
+            $('#collapse-2d66f8fd-d006-466d-8d69-f1dd62dd493c').removeClass('collapsed')
+            $('#requests-2d66f8fd-d006-466d-8d69-f1dd62dd493c').addClass('show')
+            $('#collapse-2d66f8fd-d006-466d-8d69-f1dd62dd493c').addClass('show')
+            $('#requests-3025934b-31c9-4163-94b2-0d6d20b777e4').removeClass('collapsed')
+            $('#collapse-3025934b-31c9-4163-94b2-0d6d20b777e4').removeClass('collapsed')
+            $('#requests-3025934b-31c9-4163-94b2-0d6d20b777e4').addClass('show')
+            $('#collapse-3025934b-31c9-4163-94b2-0d6d20b777e4').addClass('show')
+            $('#requests-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').removeClass('collapsed')
+            $('#collapse-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').removeClass('collapsed')
+            $('#requests-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').addClass('show')
+            $('#collapse-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').addClass('show')
+            $('#requests-2f6a209e-65d4-4876-9f82-d6dc30915d87').removeClass('collapsed')
+            $('#collapse-2f6a209e-65d4-4876-9f82-d6dc30915d87').removeClass('collapsed')
+            $('#requests-2f6a209e-65d4-4876-9f82-d6dc30915d87').addClass('show')
+            $('#collapse-2f6a209e-65d4-4876-9f82-d6dc30915d87').addClass('show')
         $('#openAllRequests').html("Collapse Requests");
         break;
     case 2:
-            $('#requests-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').addClass('collapsed')
-            $('#collapse-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').addClass('collapsed')
-            $('#requests-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').removeClass('show')
-            $('#collapse-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').removeClass('show')
-            $('#requests-d5978065-0bef-45d0-bc24-d9b0d71e7958').addClass('collapsed')
-            $('#collapse-d5978065-0bef-45d0-bc24-d9b0d71e7958').addClass('collapsed')
-            $('#requests-d5978065-0bef-45d0-bc24-d9b0d71e7958').removeClass('show')
-            $('#collapse-d5978065-0bef-45d0-bc24-d9b0d71e7958').removeClass('show')
-            $('#requests-f384df3b-0405-40ef-9c5c-0bfadb084c62').addClass('collapsed')
-            $('#collapse-f384df3b-0405-40ef-9c5c-0bfadb084c62').addClass('collapsed')
-            $('#requests-f384df3b-0405-40ef-9c5c-0bfadb084c62').removeClass('show')
-            $('#collapse-f384df3b-0405-40ef-9c5c-0bfadb084c62').removeClass('show')
-            $('#requests-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').addClass('collapsed')
-            $('#collapse-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').addClass('collapsed')
-            $('#requests-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').removeClass('show')
-            $('#collapse-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').removeClass('show')
-            $('#requests-decf315a-4db7-48a3-aafd-24b9f415fce7').addClass('collapsed')
-            $('#collapse-decf315a-4db7-48a3-aafd-24b9f415fce7').addClass('collapsed')
-            $('#requests-decf315a-4db7-48a3-aafd-24b9f415fce7').removeClass('show')
-            $('#collapse-decf315a-4db7-48a3-aafd-24b9f415fce7').removeClass('show')
-            $('#requests-bb34b1f4-d5f8-4193-9db6-93d57c258be5').addClass('collapsed')
-            $('#collapse-bb34b1f4-d5f8-4193-9db6-93d57c258be5').addClass('collapsed')
-            $('#requests-bb34b1f4-d5f8-4193-9db6-93d57c258be5').removeClass('show')
-            $('#collapse-bb34b1f4-d5f8-4193-9db6-93d57c258be5').removeClass('show')
+            $('#requests-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').addClass('collapsed')
+            $('#collapse-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').addClass('collapsed')
+            $('#requests-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').removeClass('show')
+            $('#collapse-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').removeClass('show')
+            $('#requests-d4749a07-8859-4eb3-9130-46c40f5d6a1a').addClass('collapsed')
+            $('#collapse-d4749a07-8859-4eb3-9130-46c40f5d6a1a').addClass('collapsed')
+            $('#requests-d4749a07-8859-4eb3-9130-46c40f5d6a1a').removeClass('show')
+            $('#collapse-d4749a07-8859-4eb3-9130-46c40f5d6a1a').removeClass('show')
+            $('#requests-2d66f8fd-d006-466d-8d69-f1dd62dd493c').addClass('collapsed')
+            $('#collapse-2d66f8fd-d006-466d-8d69-f1dd62dd493c').addClass('collapsed')
+            $('#requests-2d66f8fd-d006-466d-8d69-f1dd62dd493c').removeClass('show')
+            $('#collapse-2d66f8fd-d006-466d-8d69-f1dd62dd493c').removeClass('show')
+            $('#requests-3025934b-31c9-4163-94b2-0d6d20b777e4').addClass('collapsed')
+            $('#collapse-3025934b-31c9-4163-94b2-0d6d20b777e4').addClass('collapsed')
+            $('#requests-3025934b-31c9-4163-94b2-0d6d20b777e4').removeClass('show')
+            $('#collapse-3025934b-31c9-4163-94b2-0d6d20b777e4').removeClass('show')
+            $('#requests-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').addClass('collapsed')
+            $('#collapse-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').addClass('collapsed')
+            $('#requests-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').removeClass('show')
+            $('#collapse-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').removeClass('show')
+            $('#requests-2f6a209e-65d4-4876-9f82-d6dc30915d87').addClass('collapsed')
+            $('#collapse-2f6a209e-65d4-4876-9f82-d6dc30915d87').addClass('collapsed')
+            $('#requests-2f6a209e-65d4-4876-9f82-d6dc30915d87').removeClass('show')
+            $('#collapse-2f6a209e-65d4-4876-9f82-d6dc30915d87').removeClass('show')
         $('#openAllRequests').html("Expand Requests");
         break;
 }
@@ -2233,57 +2715,57 @@ $('#openAllSkipped').on('click', function(e) {
 let clickCount = $(this).data("clickCount") || 1
 switch (clickCount){
     case 1:
-            $('#skipped-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').removeClass('collapsed')
-            $('#skipped-collapse-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').removeClass('collapsed')
-            $('#skipped-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').addClass('show')
-            $('#skipped-collapse-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').addClass('show')
-            $('#skipped-d5978065-0bef-45d0-bc24-d9b0d71e7958').removeClass('collapsed')
-            $('#skipped-collapse-d5978065-0bef-45d0-bc24-d9b0d71e7958').removeClass('collapsed')
-            $('#skipped-d5978065-0bef-45d0-bc24-d9b0d71e7958').addClass('show')
-            $('#skipped-collapse-d5978065-0bef-45d0-bc24-d9b0d71e7958').addClass('show')
-            $('#skipped-f384df3b-0405-40ef-9c5c-0bfadb084c62').removeClass('collapsed')
-            $('#skipped-collapse-f384df3b-0405-40ef-9c5c-0bfadb084c62').removeClass('collapsed')
-            $('#skipped-f384df3b-0405-40ef-9c5c-0bfadb084c62').addClass('show')
-            $('#skipped-collapse-f384df3b-0405-40ef-9c5c-0bfadb084c62').addClass('show')
-            $('#skipped-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').removeClass('collapsed')
-            $('#skipped-collapse-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').removeClass('collapsed')
-            $('#skipped-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').addClass('show')
-            $('#skipped-collapse-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').addClass('show')
-            $('#skipped-decf315a-4db7-48a3-aafd-24b9f415fce7').removeClass('collapsed')
-            $('#skipped-collapse-decf315a-4db7-48a3-aafd-24b9f415fce7').removeClass('collapsed')
-            $('#skipped-decf315a-4db7-48a3-aafd-24b9f415fce7').addClass('show')
-            $('#skipped-collapse-decf315a-4db7-48a3-aafd-24b9f415fce7').addClass('show')
-            $('#skipped-bb34b1f4-d5f8-4193-9db6-93d57c258be5').removeClass('collapsed')
-            $('#skipped-collapse-bb34b1f4-d5f8-4193-9db6-93d57c258be5').removeClass('collapsed')
-            $('#skipped-bb34b1f4-d5f8-4193-9db6-93d57c258be5').addClass('show')
-            $('#skipped-collapse-bb34b1f4-d5f8-4193-9db6-93d57c258be5').addClass('show')
+            $('#skipped-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').removeClass('collapsed')
+            $('#skipped-collapse-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').removeClass('collapsed')
+            $('#skipped-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').addClass('show')
+            $('#skipped-collapse-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').addClass('show')
+            $('#skipped-d4749a07-8859-4eb3-9130-46c40f5d6a1a').removeClass('collapsed')
+            $('#skipped-collapse-d4749a07-8859-4eb3-9130-46c40f5d6a1a').removeClass('collapsed')
+            $('#skipped-d4749a07-8859-4eb3-9130-46c40f5d6a1a').addClass('show')
+            $('#skipped-collapse-d4749a07-8859-4eb3-9130-46c40f5d6a1a').addClass('show')
+            $('#skipped-2d66f8fd-d006-466d-8d69-f1dd62dd493c').removeClass('collapsed')
+            $('#skipped-collapse-2d66f8fd-d006-466d-8d69-f1dd62dd493c').removeClass('collapsed')
+            $('#skipped-2d66f8fd-d006-466d-8d69-f1dd62dd493c').addClass('show')
+            $('#skipped-collapse-2d66f8fd-d006-466d-8d69-f1dd62dd493c').addClass('show')
+            $('#skipped-3025934b-31c9-4163-94b2-0d6d20b777e4').removeClass('collapsed')
+            $('#skipped-collapse-3025934b-31c9-4163-94b2-0d6d20b777e4').removeClass('collapsed')
+            $('#skipped-3025934b-31c9-4163-94b2-0d6d20b777e4').addClass('show')
+            $('#skipped-collapse-3025934b-31c9-4163-94b2-0d6d20b777e4').addClass('show')
+            $('#skipped-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').removeClass('collapsed')
+            $('#skipped-collapse-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').removeClass('collapsed')
+            $('#skipped-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').addClass('show')
+            $('#skipped-collapse-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').addClass('show')
+            $('#skipped-2f6a209e-65d4-4876-9f82-d6dc30915d87').removeClass('collapsed')
+            $('#skipped-collapse-2f6a209e-65d4-4876-9f82-d6dc30915d87').removeClass('collapsed')
+            $('#skipped-2f6a209e-65d4-4876-9f82-d6dc30915d87').addClass('show')
+            $('#skipped-collapse-2f6a209e-65d4-4876-9f82-d6dc30915d87').addClass('show')
         $('#openAllSkipped').html("Collapse All Skipped Tests");
         break;
     case 2:
-            $('#skipped-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').addClass('collapsed')
-            $('#skipped-collapse-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').addClass('collapsed')
-            $('#skipped-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').removeClass('show')
-            $('#skipped-collapse-2b47c4d8-0988-4fb9-b6b6-fa0166f30b1e').removeClass('show')
-            $('#skipped-d5978065-0bef-45d0-bc24-d9b0d71e7958').addClass('collapsed')
-            $('#skipped-collapse-d5978065-0bef-45d0-bc24-d9b0d71e7958').addClass('collapsed')
-            $('#skipped-d5978065-0bef-45d0-bc24-d9b0d71e7958').removeClass('show')
-            $('#skipped-collapse-d5978065-0bef-45d0-bc24-d9b0d71e7958').removeClass('show')
-            $('#skipped-f384df3b-0405-40ef-9c5c-0bfadb084c62').addClass('collapsed')
-            $('#skipped-collapse-f384df3b-0405-40ef-9c5c-0bfadb084c62').addClass('collapsed')
-            $('#skipped-f384df3b-0405-40ef-9c5c-0bfadb084c62').removeClass('show')
-            $('#skipped-collapse-f384df3b-0405-40ef-9c5c-0bfadb084c62').removeClass('show')
-            $('#skipped-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').addClass('collapsed')
-            $('#skipped-collapse-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').addClass('collapsed')
-            $('#skipped-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').removeClass('show')
-            $('#skipped-collapse-f99b5fba-3909-44a7-8d3e-95d4cc52bfe6').removeClass('show')
-            $('#skipped-decf315a-4db7-48a3-aafd-24b9f415fce7').addClass('collapsed')
-            $('#skipped-collapse-decf315a-4db7-48a3-aafd-24b9f415fce7').addClass('collapsed')
-            $('#skipped-decf315a-4db7-48a3-aafd-24b9f415fce7').removeClass('show')
-            $('#skipped-collapse-decf315a-4db7-48a3-aafd-24b9f415fce7').removeClass('show')
-            $('#skipped-bb34b1f4-d5f8-4193-9db6-93d57c258be5').addClass('collapsed')
-            $('#skipped-collapse-bb34b1f4-d5f8-4193-9db6-93d57c258be5').addClass('collapsed')
-            $('#skipped-bb34b1f4-d5f8-4193-9db6-93d57c258be5').removeClass('show')
-            $('#skipped-collapse-bb34b1f4-d5f8-4193-9db6-93d57c258be5').removeClass('show')
+            $('#skipped-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').addClass('collapsed')
+            $('#skipped-collapse-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').addClass('collapsed')
+            $('#skipped-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').removeClass('show')
+            $('#skipped-collapse-9088e1c4-81f0-41c8-b4e2-c1cd9b2689ac').removeClass('show')
+            $('#skipped-d4749a07-8859-4eb3-9130-46c40f5d6a1a').addClass('collapsed')
+            $('#skipped-collapse-d4749a07-8859-4eb3-9130-46c40f5d6a1a').addClass('collapsed')
+            $('#skipped-d4749a07-8859-4eb3-9130-46c40f5d6a1a').removeClass('show')
+            $('#skipped-collapse-d4749a07-8859-4eb3-9130-46c40f5d6a1a').removeClass('show')
+            $('#skipped-2d66f8fd-d006-466d-8d69-f1dd62dd493c').addClass('collapsed')
+            $('#skipped-collapse-2d66f8fd-d006-466d-8d69-f1dd62dd493c').addClass('collapsed')
+            $('#skipped-2d66f8fd-d006-466d-8d69-f1dd62dd493c').removeClass('show')
+            $('#skipped-collapse-2d66f8fd-d006-466d-8d69-f1dd62dd493c').removeClass('show')
+            $('#skipped-3025934b-31c9-4163-94b2-0d6d20b777e4').addClass('collapsed')
+            $('#skipped-collapse-3025934b-31c9-4163-94b2-0d6d20b777e4').addClass('collapsed')
+            $('#skipped-3025934b-31c9-4163-94b2-0d6d20b777e4').removeClass('show')
+            $('#skipped-collapse-3025934b-31c9-4163-94b2-0d6d20b777e4').removeClass('show')
+            $('#skipped-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').addClass('collapsed')
+            $('#skipped-collapse-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').addClass('collapsed')
+            $('#skipped-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').removeClass('show')
+            $('#skipped-collapse-ff8faec1-9d9b-4a4d-910f-c6bd6a0a19ad').removeClass('show')
+            $('#skipped-2f6a209e-65d4-4876-9f82-d6dc30915d87').addClass('collapsed')
+            $('#skipped-collapse-2f6a209e-65d4-4876-9f82-d6dc30915d87').addClass('collapsed')
+            $('#skipped-2f6a209e-65d4-4876-9f82-d6dc30915d87').removeClass('show')
+            $('#skipped-collapse-2f6a209e-65d4-4876-9f82-d6dc30915d87').removeClass('show')
         $('#openAllSkipped').html("Expand All Skipped Tests");
         break;
 }
@@ -2301,9 +2783,237 @@ let failedItemContent
 let failedItemHeading
 switch (clickCount){
     case 1:
+            failedItemHeading = $('#fails-602542e2-24f3-4312-82bb-09523ac4d75b');
+            failedItemContent = $("#fails-collapse-602542e2-24f3-4312-82bb-09523ac4d75b");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-104a39ee-370a-4a4a-ac1b-a1976d967206');
+            failedItemContent = $("#fails-collapse-104a39ee-370a-4a4a-ac1b-a1976d967206");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-d5e9c79b-72da-4f52-903b-fee198bc56f2');
+            failedItemContent = $("#fails-collapse-d5e9c79b-72da-4f52-903b-fee198bc56f2");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-a2724169-c76c-4ea4-b595-f8ba5c137d37');
+            failedItemContent = $("#fails-collapse-a2724169-c76c-4ea4-b595-f8ba5c137d37");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-821ef219-b90c-4924-9014-126bd64d77b8');
+            failedItemContent = $("#fails-collapse-821ef219-b90c-4924-9014-126bd64d77b8");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-2b37e551-29b2-46cb-b672-50984d98e190');
+            failedItemContent = $("#fails-collapse-2b37e551-29b2-46cb-b672-50984d98e190");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-c8493351-fbba-4d21-8010-9d1c5a58e189');
+            failedItemContent = $("#fails-collapse-c8493351-fbba-4d21-8010-9d1c5a58e189");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-17a7ce7c-0d26-4a1f-9085-87c2867cd523');
+            failedItemContent = $("#fails-collapse-17a7ce7c-0d26-4a1f-9085-87c2867cd523");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-b822a4ad-5661-4f64-ad69-25be386295e7');
+            failedItemContent = $("#fails-collapse-b822a4ad-5661-4f64-ad69-25be386295e7");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-85d64f84-3705-47f7-8b4d-b4af5148b979');
+            failedItemContent = $("#fails-collapse-85d64f84-3705-47f7-8b4d-b4af5148b979");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-abdf7118-9ff9-429a-b70a-79fb256eeb30');
+            failedItemContent = $("#fails-collapse-abdf7118-9ff9-429a-b70a-79fb256eeb30");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-6197c0d7-ec73-438c-8e34-7c6bede71de8');
+            failedItemContent = $("#fails-collapse-6197c0d7-ec73-438c-8e34-7c6bede71de8");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-a43c1e4c-d64b-4376-b13c-141eec43d46d');
+            failedItemContent = $("#fails-collapse-a43c1e4c-d64b-4376-b13c-141eec43d46d");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-86267f07-3214-451d-806a-3cb63cabeac9');
+            failedItemContent = $("#fails-collapse-86267f07-3214-451d-806a-3cb63cabeac9");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-2c6cb2f8-6b79-4e57-b7b8-9ec29e53aa02');
+            failedItemContent = $("#fails-collapse-2c6cb2f8-6b79-4e57-b7b8-9ec29e53aa02");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-d743c8de-f066-4f89-8bd9-d35ee2d393b8');
+            failedItemContent = $("#fails-collapse-d743c8de-f066-4f89-8bd9-d35ee2d393b8");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-37ba51c5-0905-4a1c-b041-890c3d1038ae');
+            failedItemContent = $("#fails-collapse-37ba51c5-0905-4a1c-b041-890c3d1038ae");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-00a0ad29-c67a-480b-b628-7df21be90d0e');
+            failedItemContent = $("#fails-collapse-00a0ad29-c67a-480b-b628-7df21be90d0e");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
+            failedItemHeading = $('#fails-76fca041-4e02-43c2-9fbe-58b0d94d283e');
+            failedItemContent = $("#fails-collapse-76fca041-4e02-43c2-9fbe-58b0d94d283e");
+            failedItemHeading.removeClass('collapsed')
+            failedItemContent.removeClass('collapsed')
+            failedItemHeading.addClass('show')
+            failedItemContent.addClass('show')
         $('#openAllFailed').html("Collapse All Failed Tests");
         break;
     case 2:
+            failedItemHeading = $('#fails-602542e2-24f3-4312-82bb-09523ac4d75b');
+            failedItemContent = $("#fails-collapse-602542e2-24f3-4312-82bb-09523ac4d75b");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-104a39ee-370a-4a4a-ac1b-a1976d967206');
+            failedItemContent = $("#fails-collapse-104a39ee-370a-4a4a-ac1b-a1976d967206");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-d5e9c79b-72da-4f52-903b-fee198bc56f2');
+            failedItemContent = $("#fails-collapse-d5e9c79b-72da-4f52-903b-fee198bc56f2");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-a2724169-c76c-4ea4-b595-f8ba5c137d37');
+            failedItemContent = $("#fails-collapse-a2724169-c76c-4ea4-b595-f8ba5c137d37");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-821ef219-b90c-4924-9014-126bd64d77b8');
+            failedItemContent = $("#fails-collapse-821ef219-b90c-4924-9014-126bd64d77b8");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-2b37e551-29b2-46cb-b672-50984d98e190');
+            failedItemContent = $("#fails-collapse-2b37e551-29b2-46cb-b672-50984d98e190");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-c8493351-fbba-4d21-8010-9d1c5a58e189');
+            failedItemContent = $("#fails-collapse-c8493351-fbba-4d21-8010-9d1c5a58e189");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-17a7ce7c-0d26-4a1f-9085-87c2867cd523');
+            failedItemContent = $("#fails-collapse-17a7ce7c-0d26-4a1f-9085-87c2867cd523");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-b822a4ad-5661-4f64-ad69-25be386295e7');
+            failedItemContent = $("#fails-collapse-b822a4ad-5661-4f64-ad69-25be386295e7");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-85d64f84-3705-47f7-8b4d-b4af5148b979');
+            failedItemContent = $("#fails-collapse-85d64f84-3705-47f7-8b4d-b4af5148b979");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-abdf7118-9ff9-429a-b70a-79fb256eeb30');
+            failedItemContent = $("#fails-collapse-abdf7118-9ff9-429a-b70a-79fb256eeb30");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-6197c0d7-ec73-438c-8e34-7c6bede71de8');
+            failedItemContent = $("#fails-collapse-6197c0d7-ec73-438c-8e34-7c6bede71de8");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-a43c1e4c-d64b-4376-b13c-141eec43d46d');
+            failedItemContent = $("#fails-collapse-a43c1e4c-d64b-4376-b13c-141eec43d46d");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-86267f07-3214-451d-806a-3cb63cabeac9');
+            failedItemContent = $("#fails-collapse-86267f07-3214-451d-806a-3cb63cabeac9");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-2c6cb2f8-6b79-4e57-b7b8-9ec29e53aa02');
+            failedItemContent = $("#fails-collapse-2c6cb2f8-6b79-4e57-b7b8-9ec29e53aa02");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-d743c8de-f066-4f89-8bd9-d35ee2d393b8');
+            failedItemContent = $("#fails-collapse-d743c8de-f066-4f89-8bd9-d35ee2d393b8");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-37ba51c5-0905-4a1c-b041-890c3d1038ae');
+            failedItemContent = $("#fails-collapse-37ba51c5-0905-4a1c-b041-890c3d1038ae");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-00a0ad29-c67a-480b-b628-7df21be90d0e');
+            failedItemContent = $("#fails-collapse-00a0ad29-c67a-480b-b628-7df21be90d0e");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
+            failedItemHeading = $('#fails-76fca041-4e02-43c2-9fbe-58b0d94d283e');
+            failedItemContent = $("#fails-collapse-76fca041-4e02-43c2-9fbe-58b0d94d283e");
+            failedItemHeading.removeClass('show')
+            failedItemContent.removeClass('show')
+            failedItemHeading.addClass('collapsed')
+            failedItemContent.addClass('collapsed')
         $('#openAllFailed').html("Expand All Failed Tests");
         break;
 }
@@ -2428,6 +3138,8 @@ function scrollFunction() {
     document.getElementById("openAllRequests").style.display = "none";
 
 
+    document.getElementById("showOnlyFailures").style.display = "none";
+    document.getElementById("openAllFailed").style.display = "none";
   } else {
     document.getElementById("topOfRequestsScreen").style.display = "none";
     document.getElementById("topOfFailuresScreen").style.display = "none";
@@ -2435,6 +3147,8 @@ function scrollFunction() {
     document.getElementById("openAll").style.display = "block";
     document.getElementById("openAllRequests").style.display = "block";
 
+    document.getElementById("showOnlyFailures").style.display = "block";
+    document.getElementById("openAllFailed").style.display = "block";
   }
 }
 
@@ -2497,6 +3211,12 @@ window.onload = function () {
   document.getElementById('iteration-0').click();
   document.getElementById('iterationSelected').innerHTML = `Iteration ${document.getElementById('iteration-0').innerHTML} selected`
 
+    $("#iteration-0").removeClass('itPassed').addClass('itFailed')
+    $("#iteration-0").removeClass('itPassed').addClass('itFailed')
+    $("#iteration-0").removeClass('itPassed').addClass('itFailed')
+    $("#iteration-0").removeClass('itPassed').addClass('itFailed')
+    $("#iteration-0").removeClass('itPassed').addClass('itFailed')
+    $("#iteration-0").removeClass('itPassed').addClass('itFailed')
 }
 </script>
 
